@@ -108,7 +108,6 @@
 /* Header used by the apps: SCC logo (links to the site) and the section name. */
 .scc-header {
   background: #fff;
-  border-bottom: 1px solid var(--scc-secondary-200);
 }
 .scc-header-inner {
   max-width: 64rem;
@@ -158,42 +157,75 @@
 .scc-nav a[aria-current="page"] {
   color: var(--scc-accent-600);
 }
+/* From tablets up, the links are as big and as far apart as the site's (text-base, space-x-8). */
+@media (min-width: 768px) {
+  .scc-nav {
+    gap: 0.5rem 2rem;
+    font-size: 1rem;
+  }
+}
 
-/* Footer used by the apps, same look as the site footer. */
+/* Footer used by the apps: a short version of the site footer (components/Footer.astro),
+   with its colors and text sizes. Name and links on top; copyright and privacy policy below. */
 .scc-footer {
   background: #111827;
   color: #9ca3af;
-  font-size: 0.875rem;
+  padding: 3rem 0 2rem;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 .scc-footer-inner {
   max-width: 64rem;
   margin: 0 auto;
-  padding: 2rem 1rem;
+  padding: 0 1rem;
+}
+.scc-footer-top {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 1rem 2rem;
 }
 .scc-footer strong {
   display: block;
   font-family: var(--scc-font-display);
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 1.25rem;
   color: #fff;
 }
 .scc-footer nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
+  gap: 0.5rem 1.5rem;
 }
 .scc-footer a {
-  color: #d1d5db;
+  color: #9ca3af;
+  font-weight: 400;
   text-decoration: none;
+  transition: color 0.15s;
 }
 .scc-footer a:hover {
-  color: #fff;
-  text-decoration: underline;
+  color: var(--scc-primary-400);
+  text-decoration: none;
+}
+.scc-footer p {
+  margin: 0;
+}
+.scc-footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #1f2937;
+  font-size: 0.875rem;
+}
+@media (min-width: 768px) {
+  .scc-footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
 }
 
 /* Buttons: amber with dark text for the main action; outlined for the rest. */
