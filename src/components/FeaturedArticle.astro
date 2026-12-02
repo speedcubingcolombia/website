@@ -27,14 +27,14 @@ const formattedDate = formatDate(featuredArticle.data.date, "es");
 
 <section class="section bg-secondary-200">
   <div class="container-custom">
-    <div class="text-center mb-12">
+    <div class="text-center mb-6 md:mb-12">
       <h2
-        class="text-3xl md:text-4xl font-bold text-secondary-900 mb-4"
+        class="text-2xl md:text-4xl font-bold text-secondary-900 mb-2 md:mb-4"
       >
         Artículo Destacado
       </h2>
       <p
-        class="text-lg text-secondary-600 max-w-2xl mx-auto"
+        class="text-base md:text-lg text-secondary-600 max-w-2xl mx-auto"
       >
         No te pierdas de las noticias más importantes y actualizaciones del
         mundo del Speedcubing en Colombia.
@@ -49,7 +49,7 @@ const formattedDate = formatDate(featuredArticle.data.date, "es");
           <div class="grid md:grid-cols-2 gap-0">
             <!-- Imagen del artículo -->
             <div
-              class="relative h-48 md:h-full overflow-hidden flex items-center justify-center bg-primary-50"
+              class="relative h-32 md:h-full overflow-hidden flex items-center justify-center bg-primary-50"
             >
               {
                 featuredArticle.data.image ? (
@@ -63,7 +63,7 @@ const formattedDate = formatDate(featuredArticle.data.date, "es");
                   <img
                     src="/navbar_logo.svg"
                     alt=""
-                    class="h-20 w-auto"
+                    class="h-12 md:h-20 w-auto"
                     loading="lazy"
                   />
                 )
@@ -71,10 +71,10 @@ const formattedDate = formatDate(featuredArticle.data.date, "es");
             </div>
 
             <!-- Contenido del artículo -->
-            <div class="p-8 flex flex-col justify-between">
+            <div class="p-5 md:p-8 flex flex-col justify-between">
               <div>
                 <!-- Categoría -->
-                <div class="flex items-center mb-4">
+                <div class="flex items-center mb-3 md:mb-4">
                   <span
                     class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-accent-100 text-accent-800"
                   >
@@ -84,14 +84,14 @@ const formattedDate = formatDate(featuredArticle.data.date, "es");
 
                 <!-- Título -->
                 <h3
-                  class="text-xl md:text-2xl font-bold text-secondary-900 mb-4 leading-tight"
+                  class="text-lg md:text-2xl font-bold text-secondary-900 mb-2 md:mb-4 leading-tight"
                 >
                   {featuredArticle.data.title}
                 </h3>
 
                 <!-- Resumen -->
                 <p
-                  class="text-secondary-600 mb-6 leading-relaxed"
+                  class="text-secondary-600 mb-4 md:mb-6 leading-relaxed"
                 >
                   {featuredArticle.data.excerpt}
                 </p>
@@ -100,7 +100,7 @@ const formattedDate = formatDate(featuredArticle.data.date, "es");
               <!-- Meta información y CTA -->
               <div>
                 <div
-                  class="flex items-center justify-between text-sm text-secondary-500 mb-6"
+                  class="flex items-center justify-between text-sm text-secondary-500 mb-4 md:mb-6"
                 >
                   <div class="flex items-center space-x-4">
                     <span>{featuredArticle.data.author}</span>
