@@ -165,6 +165,93 @@
   }
 }
 
+/* Phones: the links go into a menu behind a burger button, like the site's header
+   (components/Header.astro). It is a <details>, so it opens without JavaScript:
+   <details class="scc-menu"><summary>(two svg icons)</summary><div class="scc-menu-panel">links</div></details> */
+.scc-menu {
+  display: none;
+  position: relative;
+}
+.scc-menu > summary {
+  display: block;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  color: var(--scc-secondary-600);
+  cursor: pointer;
+  list-style: none;
+}
+.scc-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.scc-menu > summary:hover {
+  color: var(--scc-secondary-900);
+}
+.scc-menu > summary svg {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+/* Burger while closed, cross while open. */
+.scc-menu > summary svg + svg,
+.scc-menu[open] > summary svg:first-child {
+  display: none;
+}
+.scc-menu[open] > summary svg + svg {
+  display: block;
+}
+.scc-menu-panel {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: 50;
+  width: 12rem;
+  padding: 0.5rem 0;
+  border-radius: 0.375rem;
+  background: #fff;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1), 0 0 0 1px rgb(0 0 0 / 0.05);
+}
+.scc-menu-panel a,
+.scc-menu-panel button {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--scc-secondary-700);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.scc-menu-panel a:hover,
+.scc-menu-panel button:hover {
+  background: var(--scc-secondary-100);
+  text-decoration: none;
+}
+.scc-menu-panel a[aria-current="page"] {
+  background: var(--scc-accent-100);
+  color: var(--scc-accent-800);
+  font-weight: 500;
+}
+/* Who is logged in, above "Salir". */
+.scc-menu-panel p {
+  margin: 0.25rem 0 0;
+  padding: 0.5rem 1rem 0;
+  border-top: 1px solid var(--scc-secondary-100);
+  font-size: 0.75rem;
+  color: var(--scc-secondary-500);
+}
+@media (max-width: 767px) {
+  .scc-nav {
+    display: none;
+  }
+  .scc-menu {
+    display: block;
+  }
+}
+
 /* Footer used by the apps: a short version of the site footer (components/Footer.astro),
    with its colors and text sizes. Name and links on top; copyright and privacy policy below. */
 .scc-footer {
