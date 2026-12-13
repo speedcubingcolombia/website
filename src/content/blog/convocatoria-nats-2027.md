@@ -5,7 +5,7 @@ date: 2027-01-04
 author: "Speedcubing Colombia"
 authorAvatar: "/sac/ssc.png"
 category: "Convocatoria"
-image: "/nats2026/trofeos_nats_2025.jpg"
+image: "/nats2027/coliseo_paipa_2026.jpg"
 ---
 
 <div style="border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#1A2E7A 0%,#0f1c4d 100%);color:#ffffff;padding:clamp(24px,5vw,48px);margin:0 0 2.5rem;box-shadow:0 20px 45px -20px rgba(26,46,122,0.6);">
@@ -36,6 +36,11 @@ Aquí te contamos **cómo funciona el proceso**, **qué debe tener tu propuesta*
 - **💛 Experiencia única.** Liderar un evento de esta escala forma organizadores de primer nivel.
 
 Como referencia, en 2025 compitieron **162 personas** en el Colombian Nationals Eje Cafetero (Pereira) durante tres días, y en 2026 el nacional se realizó en **Paipa (Boyacá)** del 14 al 16 de noviembre.
+
+<figure style="margin:2rem 0;">
+<img src="/nats2027/foto_grupal_paipa_2026.jpg" alt="Foto grupal de competidores y staff en el Colombian Nationals Paipa 2026" width="1196" height="437" loading="lazy" style="width:100%;height:auto;border-radius:16px;" />
+<figcaption style="font-size:0.9rem;color:#6b7280;margin-top:8px;text-align:center;">Colombian Nationals Paipa 2026, en el Coliseo Municipal de Paipa (Boyacá).</figcaption>
+</figure>
 
 ---
 
