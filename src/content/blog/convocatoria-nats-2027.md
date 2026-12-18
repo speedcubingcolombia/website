@@ -72,7 +72,7 @@ Como referencia, en 2025 compitieron **162 personas** en el Colombian Nationals 
 
 ## 📄 Qué debe tener tu propuesta
 
-Tu PDF es una **propuesta completa**, como las que han presentado los organizadores de ediciones anteriores. Puedes ver esas propuestas de 2024, 2025 y 2026 como referencia en [esta carpeta](https://drive.google.com/drive/folders/1Hzr3nWJwDvV8s_qJQQrDjBjcCak8uLgo). Usa estas secciones:
+Tu PDF es una **propuesta completa**, como las que han presentado los organizadores de ediciones anteriores. Puedes ver esas propuestas de 2024, 2025 y 2026 como referencia en [esta carpeta](https://drive.google.com/drive/folders/1vRPbKrnEI0RWRig0Q45Mh0DRjOYn0Jf2). Usa estas secciones:
 
 1. **Carta de motivación:** por qué tu ciudad y tu equipo.
 2. **Descripción general:** nombre del torneo, ciudad, lugar y dirección, fechas, organizadores, cupo, valor de inscripción y categorías.
@@ -225,7 +225,7 @@ Cualquier equipo o comunidad de speedcubing en Colombia que cumpla los requisito
 No. Lo que importa es que el lugar, el acceso y el hospedaje estén a la altura de un campeonato nacional.
 
 **¿Hay ejemplos de propuestas anteriores?**
-Sí. Las propuestas presentadas para las ediciones 2024, 2025 y 2026, incluida la de Paipa que ganó en 2026, están en [esta carpeta](https://drive.google.com/drive/folders/1Hzr3nWJwDvV8s_qJQQrDjBjcCak8uLgo).
+Sí. Las propuestas presentadas para las ediciones 2024, 2025 y 2026, incluida la de Paipa que ganó en 2026, están en [esta carpeta](https://drive.google.com/drive/folders/1vRPbKrnEI0RWRig0Q45Mh0DRjOYn0Jf2).
 
 **¿Puedo cambiar mi propuesta después de enviarla?**
 Sí, hasta el cierre. Después del cierre queda fija.
