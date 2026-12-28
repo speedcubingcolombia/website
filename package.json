@@ -24,10 +24,10 @@
     "@fontsource-variable/lexend": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "alpinejs": "^3.17.6",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "tailwindcss": "^4.1.11"
   },
   "devDependencies": {
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   }
 }
