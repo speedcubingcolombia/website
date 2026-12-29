@@ -1,6 +1,6 @@
 ---
 title: "Convocatoria de Sede: Colombian Nationals 2027"
-excerpt: "Abrimos la convocatoria para elegir la ciudad y el equipo organizador del Colombian Nationals 2027. Conoce el proceso, qué debe tener tu propuesta y cómo evaluamos las postulaciones. Recibimos propuestas hasta el [28 de febrero de 2027]."
+excerpt: "Abrimos la convocatoria para elegir la ciudad y el equipo organizador del Colombian Nationals 2027. Conoce el proceso, qué debe tener tu propuesta y cómo evaluamos las postulaciones. Recibimos propuestas hasta el 14 de marzo de 2027."
 date: 2027-01-04
 author: "Speedcubing Colombia"
 authorAvatar: "/sac/ssc.png"
@@ -14,7 +14,7 @@ image: "/nats2027/coliseo_paipa_2026.jpg"
   <p style="color:#e6ebff;font-size:clamp(1rem,2.5vw,1.2rem);max-width:640px;margin:0 0 1.75rem;">Buscamos la ciudad y el equipo que recibirán el campeonato nacional oficial de la WCA más grande del país. Postúlate desde la plataforma de torneos de Speedcubing Colombia.</p>
   <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
     <div style="display:flex;flex-direction:column;line-height:1.2;">
-      <span style="color:#FFD700;font-weight:800;font-size:1.1rem;">📅 Abierta del 4 de enero al [28 de febrero] de 2027</span>
+      <span style="color:#FFD700;font-weight:800;font-size:1.1rem;">📅 Abierta del 4 de enero al 14 de marzo de 2027</span>
       <span style="color:#c3ccf5;font-size:0.9rem;">[correo de la convocatoria]</span>
     </div>
   </div>
@@ -49,24 +49,24 @@ Como referencia, en 2025 compitieron **162 personas** en el Colombian Nationals 
 | | |
 | --- | --- |
 | **Apertura** | 4 de enero de 2027 |
-| **Cierre** | [28 de febrero de 2027, a las 23:59 hora de Colombia] |
+| **Cierre** | Domingo 14 de marzo de 2027, a las 23:59 (hora de Colombia) |
 | **Cómo postular** | Formulario de Nacionales en la plataforma de torneos de Speedcubing Colombia, con tu propuesta en PDF: [enlace] |
 | **Cupo mínimo del lugar** | [150] competidores, más acompañantes |
-| **Presentación en vivo** | [fecha] |
-| **Anuncio de la sede** | [fecha] |
-| **Fechas del torneo** | Las propones tú |
+| **Entrevistas y calificación** | Semana del 15 de marzo de 2027 |
+| **Anuncio de la sede** | [20 o 21] de marzo de 2027 |
+| **Fechas del torneo** | Las propones tú, antes o después del Mundial |
 
 ---
 
 ## 🗺️ Cómo funciona el proceso
 
 1. **Postulas.** Mientras la convocatoria está abierta, en la plataforma de torneos aparece el botón para postular la sede de Nacionales 2027. Llenas el formulario de torneo (fechas, lugar, cupo, categorías, cronograma y presupuesto) y subes tu propuesta en PDF. Puedes editar lo que enviaste hasta el cierre.
-2. **Cerramos.** El [28 de febrero] a las [23:59, hora de Colombia] la convocatoria se cierra. Lo enviado queda fijo y no recibimos propuestas después de esa hora.
-3. **Presentas en vivo.** Cada equipo presenta su propuesta en una reunión virtual con [el equipo de delegados de Colombia]. Prepara unas diapositivas cortas: [15 minutos de presentación y 10 de preguntas].
-4. **Votamos.** [Los delegados WCA de Colombia] califican cada propuesta con la rúbrica que publicamos más abajo. El puntaje ordena las propuestas y el equipo confirma la sede por mayoría. Un delegado que hace parte de una propuesta no califica ninguna, para que todas se evalúen en igualdad de condiciones.
-5. **Anunciamos.** El [fecha] publicamos la sede elegida y los totales por criterio de cada propuesta.
+2. **Cerramos.** El domingo 14 de marzo a las 23:59 (hora de Colombia) la convocatoria se cierra. Lo enviado queda fijo y no recibimos propuestas después de esa hora. Si tu propuesta está lista antes, envíala: podemos empezar a calificarla desde que llega.
+3. **Presentas en vivo.** La semana del 15 de marzo cada equipo tiene una entrevista virtual de 15 minutos con quienes califican, para presentar su propuesta y responder preguntas.
+4. **Votamos.** Los delegados WCA de Colombia y la junta directiva de Speedcubing Colombia califican cada propuesta en la plataforma, con la rúbrica que publicamos más abajo. Si una propuesta llegó antes, después de la entrevista revisamos su calificación. El puntaje ordena las propuestas y la sede se confirma por mayoría. Quien aparezca como organizador en alguna propuesta no califica ni vota ninguna, para que todas se evalúen en igualdad de condiciones.
+5. **Anunciamos.** El [20 o 21] de marzo publicamos la sede elegida y los totales por criterio de cada propuesta.
 6. **Publicamos el torneo.** El equipo elegido, con sus delegados, sube la competencia a la página de la WCA para su aprobación y la apertura de inscripciones.
-7. **Te acompañamos.** Speedcubing Colombia y los delegados WCA trabajan con el equipo organizador hasta el día del torneo: [difusión en nuestros canales, plataforma de inscripciones y pagos, apoyo con staff y logística].
+7. **Te acompañamos.** Speedcubing Colombia y los delegados WCA trabajan con el equipo organizador hasta el día del torneo. Cada equipo de Speedcubing Colombia (tesorería, inventario, comunicaciones y logística) define qué apoyo ofrece al nacional, como difusión en nuestras redes, equipos para la transmisión y ayuda con la logística [lista final por confirmar]. En tu propuesta nos cuentas qué apoyo necesitas.
 
 ---
 
@@ -79,11 +79,12 @@ Tu PDF es una **propuesta completa**, como las que han presentado los organizado
 3. **La ciudad y cómo llegar:** aeropuerto y terminal de transporte más cercanos con el tiempo hasta el lugar, cómo moverse en la ciudad, parqueadero (cupos y valor por día) y opciones de hospedaje cerca del lugar con precios por noche.
 4. **El lugar:** las zonas, el aforo, las medidas, la accesibilidad, los servicios, fotos o planos y la carta firmada por el propietario o administrador (ver [especificaciones del lugar](#-especificaciones-del-lugar)).
 5. **Categorías y cronograma:** eventos, rondas, límites y un horario día por día que sea realista para el número de estaciones y competidores.
-6. **Equipo organizador:** quién cubre cada rol y su experiencia (ver [estructura del equipo](#-estructura-del-equipo-organizador)).
+6. **Equipo organizador:** quién cubre cada rol y su experiencia, con los roles bien definidos; si una persona cubre varios, indícalo (ver [estructura del equipo](#-estructura-del-equipo-organizador)).
 7. **Equipo de apoyo:** cuántos jueces, runners, mezcladores y data entry necesitas, cuántos ya están confirmados y cómo se coordinan. No hacen falta los nombres.
 8. **Plan audiovisual:** transmisión en vivo, fotografía, video, sonido y escenografía de podio.
 9. **Presupuesto:** ingresos y egresos que cierren en equilibrio o con superávit (ver [guía de presupuesto](#-guía-de-presupuesto)).
-10. **Patrocinios y extras:** patrocinadores (confirmados o en conversación), inauguración con identidad regional, kit de bienvenida o mercancía, y categorías no oficiales o actividades complementarias.
+10. **Patrocinios y extras:** patrocinadores (confirmados o en conversación), ceremonia de inauguración con identidad regional o cultural, kit de bienvenida o mercancía, y categorías no oficiales o actividades complementarias.
+11. **Apoyo que pides a Speedcubing Colombia:** qué recursos, equipos o ayuda necesitas de nosotros, y qué ya tiene resuelto tu equipo.
 
 <div style="background:rgba(255,215,0,0.12);border:1px solid #FFD700;border-radius:12px;padding:16px 20px;margin:1.5rem 0;">
 💡 <strong>¿Por qué un PDF y no un enlace?</strong> Un enlace a Drive o Canva se puede seguir editando después del cierre. Con un PDF todas las propuestas se evalúan en igualdad de condiciones.
@@ -94,7 +95,7 @@ Tu PDF es una **propuesta completa**, como las que han presentado los organizado
 Son la base de la evaluación, y tu propuesta debe cumplirlos todos:
 
 - **Lugar** para al menos [150] competidores más acompañantes, con **carta firmada** por el propietario o administrador autorizando su uso en las fechas propuestas.
-- **Equipo organizador** con los cuatro roles cubiertos.
+- **Equipo organizador** con los cuatro roles cubiertos y claros.
 - **Plan de equipo de apoyo** con número de personas, roles y coordinación.
 - **Cronograma** detallado día por día.
 - **Presupuesto** en equilibrio o con superávit.
@@ -104,7 +105,7 @@ Son la base de la evaluación, y tu propuesta debe cumplirlos todos:
 
 ## 📊 Cómo evaluamos las propuestas
 
-Cada persona que vota califica cada criterio de 1 a 5. El total se calcula sobre 100 con estos pesos [por confirmar]:
+Cada persona que califica pone de 1 a 5 en cada criterio, directamente en la plataforma. El total se calcula sobre 100 con estos pesos [por confirmar]:
 
 | Criterio | Qué miramos | Peso |
 | --- | --- | --- |
@@ -117,7 +118,7 @@ Cada persona que vota califica cada criterio de 1 a 5. El total se calcula sobre
 | **Audiovisual y transmisión** | Plan concreto de transmisión, foto y video | 5 |
 | **Extras** | Inauguración, patrocinadores, kit y categorías no oficiales | 5 |
 
-La presentación en vivo es el momento para resolver dudas antes de calificar. Al anunciar la sede publicamos los totales por criterio de todas las propuestas.
+Una ceremonia de inauguración suma puntos en **Extras**. La entrevista es el momento para resolver dudas antes de calificar. Al anunciar la sede publicamos los totales por criterio de todas las propuestas.
 
 ---
 
@@ -136,7 +137,7 @@ La presentación en vivo es el momento para resolver dudas antes de calificar. A
 
 ## 📅 Fechas y categorías en 2027
 
-La **fecha del nacional la propones tú**. Los puentes festivos y las temporadas de vacaciones suelen facilitar que viajen más competidores y familias; en los últimos años el nacional se ha hecho en los puentes de noviembre.
+La **fecha del nacional la propones tú**, antes o después del Mundial. Los puentes festivos y las temporadas de vacaciones suelen facilitar que viajen más competidores y familias; en los últimos años el nacional se ha hecho en los puentes de noviembre.
 
 Ten en cuenta el calendario de la WCA en 2027 (más detalles en [Adiós Clock, hola FTO](/blog/adios-clock-hola-fto)):
 
@@ -153,7 +154,9 @@ Como en 2026, la WCA permite repartir un campeonato nacional en hasta **tres com
 | **Quiet Championship** | Solo eventos silenciosos: 3BLD, 4BLD, 5BLD, 3x3 Multi-Blind y FMC. |
 | **Fewest Moves Championship** | Únicamente FMC, y puede realizarse en varias sedes a la vez. |
 
-Ningún evento se repite en el año, y cada evento solo puede ir en los campeonatos para los que es elegible. La decisión final sobre la división la toman Speedcubing Colombia y los delegados WCA.
+Ningún evento se repite en el año, y cada evento solo puede ir en los campeonatos para los que es elegible. Separar FMC o los eventos a ciegas es decisión de cada propuesta: si lo quieres, explícalo en la tuya.
+
+Pronto le preguntaremos a la comunidad en nuestro Instagram qué espera del nacional 2027. Sus respuestas te pueden ayudar a armar la propuesta.
 
 ---
 
@@ -230,6 +233,12 @@ Sí. Las propuestas presentadas para las ediciones 2024, 2025 y 2026, incluida l
 **¿Puedo cambiar mi propuesta después de enviarla?**
 Sí, hasta el cierre. Después del cierre queda fija.
 
+**¿Puedo enviar mi propuesta antes del cierre?**
+Sí, y te lo recomendamos. Podemos empezar a calificarla desde que llega y revisamos esa calificación después de la entrevista.
+
+**¿Quién califica?**
+Los delegados WCA de Colombia y la junta directiva de Speedcubing Colombia. Quien aparezca como organizador en una propuesta no califica ninguna.
+
 **¿Qué se hace público?**
 La sede elegida y los totales por criterio de cada propuesta.
 
@@ -245,7 +254,7 @@ Escríbenos a **[correo de la convocatoria]** o habla con el delegado WCA de tu 
   <h2 style="color:#ffffff;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;margin:0 0 0.75rem;">¡Esperamos tu propuesta!</h2>
   <p style="color:#e6ebff;font-size:clamp(1rem,2.5vw,1.15rem);max-width:600px;margin:0 auto 1.75rem;">Postula tu ciudad desde la plataforma de torneos de Speedcubing Colombia antes del cierre.</p>
   <div style="margin-top:1.5rem;display:inline-flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;color:#FFD700;font-weight:700;">
-    <span>📅 Cierra el [28 de febrero de 2027]</span>
+    <span>📅 Cierra el 14 de marzo de 2027</span>
     <span style="color:#c3ccf5;">✉️ [correo de la convocatoria]</span>
   </div>
 </div>
