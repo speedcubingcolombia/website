@@ -50,7 +50,7 @@ Como referencia, en 2025 compitieron **162 personas** en el Colombian Nationals 
 | --- | --- |
 | **Apertura** | 4 de enero de 2027 |
 | **Cierre** | Domingo 14 de marzo de 2027, a las 23:59 (hora de Colombia) |
-| **Cómo postular** | Formulario de Nacionales en la plataforma de torneos de Speedcubing Colombia, con tu propuesta en PDF: [enlace] |
+| **Cómo postular** | Formulario de Nacionales en la plataforma de torneos de Speedcubing Colombia, con tu propuesta en PDF: [torneos.speedcubingcolombia.org/nacionales](https://torneos.speedcubingcolombia.org/nacionales) |
 | **Cupo mínimo del lugar** | 150 competidores, más acompañantes |
 | **Entrevistas y calificación** | Semana del 15 de marzo de 2027 |
 | **Anuncio de la sede** | Domingo 21 de marzo de 2027 |
