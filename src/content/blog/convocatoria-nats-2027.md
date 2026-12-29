@@ -15,7 +15,7 @@ image: "/nats2027/coliseo_paipa_2026.jpg"
   <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
     <div style="display:flex;flex-direction:column;line-height:1.2;">
       <span style="color:#FFD700;font-weight:800;font-size:1.1rem;">📅 Abierta del 4 de enero al 14 de marzo de 2027</span>
-      <span style="color:#c3ccf5;font-size:0.9rem;">[correo de la convocatoria]</span>
+      <span style="color:#c3ccf5;font-size:0.9rem;">nats@speedcubingcolombia.org</span>
     </div>
   </div>
 </div>
@@ -51,9 +51,9 @@ Como referencia, en 2025 compitieron **162 personas** en el Colombian Nationals 
 | **Apertura** | 4 de enero de 2027 |
 | **Cierre** | Domingo 14 de marzo de 2027, a las 23:59 (hora de Colombia) |
 | **Cómo postular** | Formulario de Nacionales en la plataforma de torneos de Speedcubing Colombia, con tu propuesta en PDF: [enlace] |
-| **Cupo mínimo del lugar** | [150] competidores, más acompañantes |
+| **Cupo mínimo del lugar** | 150 competidores, más acompañantes |
 | **Entrevistas y calificación** | Semana del 15 de marzo de 2027 |
-| **Anuncio de la sede** | [20 o 21] de marzo de 2027 |
+| **Anuncio de la sede** | Domingo 21 de marzo de 2027 |
 | **Fechas del torneo** | Las propones tú, antes o después del Mundial |
 
 ---
@@ -64,9 +64,15 @@ Como referencia, en 2025 compitieron **162 personas** en el Colombian Nationals 
 2. **Cerramos.** El domingo 14 de marzo a las 23:59 (hora de Colombia) la convocatoria se cierra. Lo enviado queda fijo y no recibimos propuestas después de esa hora. Si tu propuesta está lista antes, envíala: podemos empezar a calificarla desde que llega.
 3. **Presentas en vivo.** La semana del 15 de marzo cada equipo tiene una entrevista virtual de 15 minutos con quienes califican, para presentar su propuesta y responder preguntas.
 4. **Votamos.** Los delegados WCA de Colombia y la junta directiva de Speedcubing Colombia califican cada propuesta en la plataforma, con la rúbrica que publicamos más abajo. Si una propuesta llegó antes, después de la entrevista revisamos su calificación. El puntaje ordena las propuestas y la sede se confirma por mayoría. Quien aparezca como organizador en alguna propuesta no califica ni vota ninguna, para que todas se evalúen en igualdad de condiciones.
-5. **Anunciamos.** El [20 o 21] de marzo publicamos la sede elegida y los totales por criterio de cada propuesta.
+5. **Anunciamos.** El domingo 21 de marzo publicamos la sede elegida y los totales por criterio de cada propuesta.
 6. **Publicamos el torneo.** El equipo elegido, con sus delegados, sube la competencia a la página de la WCA para su aprobación y la apertura de inscripciones.
-7. **Te acompañamos.** Speedcubing Colombia y los delegados WCA trabajan con el equipo organizador hasta el día del torneo. Cada equipo de Speedcubing Colombia (tesorería, inventario, comunicaciones y logística) define qué apoyo ofrece al nacional, como difusión en nuestras redes, equipos para la transmisión y ayuda con la logística [lista final por confirmar]. En tu propuesta nos cuentas qué apoyo necesitas.
+7. **Te acompañamos.** Speedcubing Colombia y los delegados WCA trabajan con el equipo organizador hasta el día del torneo. Speedcubing Colombia puede apoyar con:
+   - difusión del torneo en nuestras redes;
+   - préstamo de los equipos que tengamos disponibles, como cámaras y computador para la transmisión;
+   - acompañamiento en la logística y en la planeación del evento;
+   - contacto con marcas para patrocinios.
+
+   En el formulario de postulación marcas el apoyo que necesitas, y en tu PDF nos cuentas el detalle. Cada equipo de Speedcubing Colombia puede ampliar esta lista durante 2027.
 
 ---
 
@@ -94,7 +100,7 @@ Tu PDF es una **propuesta completa**, como las que han presentado los organizado
 
 Son la base de la evaluación, y tu propuesta debe cumplirlos todos:
 
-- **Lugar** para al menos [150] competidores más acompañantes, con **carta firmada** por el propietario o administrador autorizando su uso en las fechas propuestas.
+- **Lugar** para al menos 150 competidores más acompañantes, con **carta firmada** por el propietario o administrador autorizando su uso en las fechas propuestas.
 - **Equipo organizador** con los cuatro roles cubiertos y claros.
 - **Plan de equipo de apoyo** con número de personas, roles y coordinación.
 - **Cronograma** detallado día por día.
@@ -105,7 +111,7 @@ Son la base de la evaluación, y tu propuesta debe cumplirlos todos:
 
 ## 📊 Cómo evaluamos las propuestas
 
-Cada persona que califica pone de 1 a 5 en cada criterio, directamente en la plataforma. El total se calcula sobre 100 con estos pesos [por confirmar]:
+Cada persona que califica pone de 1 a 5 en cada criterio, directamente en la plataforma. El total se calcula sobre 100. Estos pesos son provisionales y pueden ajustarse antes de calificar:
 
 | Criterio | Qué miramos | Peso |
 | --- | --- | --- |
@@ -246,7 +252,7 @@ La sede elegida y los totales por criterio de cada propuesta.
 Tu equipo trabaja con Speedcubing Colombia y los delegados WCA para publicar el torneo en la WCA y prepararlo hasta el día de la competencia.
 
 **¿Tengo dudas antes de postular, con quién hablo?**
-Escríbenos a **[correo de la convocatoria]** o habla con el delegado WCA de tu región.
+Escríbenos a **nats@speedcubingcolombia.org** o habla con el delegado WCA de tu región.
 
 ---
 
@@ -255,6 +261,6 @@ Escríbenos a **[correo de la convocatoria]** o habla con el delegado WCA de tu 
   <p style="color:#e6ebff;font-size:clamp(1rem,2.5vw,1.15rem);max-width:600px;margin:0 auto 1.75rem;">Postula tu ciudad desde la plataforma de torneos de Speedcubing Colombia antes del cierre.</p>
   <div style="margin-top:1.5rem;display:inline-flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;color:#FFD700;font-weight:700;">
     <span>📅 Cierra el 14 de marzo de 2027</span>
-    <span style="color:#c3ccf5;">✉️ [correo de la convocatoria]</span>
+    <span style="color:#c3ccf5;">✉️ nats@speedcubingcolombia.org</span>
   </div>
 </div>
